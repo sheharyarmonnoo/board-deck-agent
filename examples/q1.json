@@ -1,0 +1,31 @@
+{
+  "company": "Acme Industrial",
+  "period": "2026Q1",
+  "prior_period": "2025Q4",
+  "snapshots": [
+    {"label": "Revenue",        "period": "2026Q1", "value": 64500000, "unit": "$"},
+    {"label": "EBITDA",         "period": "2026Q1", "value": 11200000, "unit": "$"},
+    {"label": "EBITDA Margin",  "period": "2026Q1", "value": 0.174,    "unit": "%"},
+    {"label": "Free Cash Flow", "period": "2026Q1", "value": 6300000,  "unit": "$"},
+    {"label": "Net Debt",       "period": "2026Q1", "value": 168000000,"unit": "$"},
+    {"label": "Headcount",      "period": "2026Q1", "value": 412,      "unit": "people"}
+  ],
+  "prior_snapshots": [
+    {"label": "Revenue",        "period": "2025Q4", "value": 61100000, "unit": "$"},
+    {"label": "EBITDA",         "period": "2025Q4", "value": 9800000,  "unit": "$"},
+    {"label": "EBITDA Margin",  "period": "2025Q4", "value": 0.160,    "unit": "%"},
+    {"label": "Free Cash Flow", "period": "2025Q4", "value": 4900000,  "unit": "$"},
+    {"label": "Net Debt",       "period": "2025Q4", "value": 172000000,"unit": "$"},
+    {"label": "Headcount",      "period": "2025Q4", "value": 405,      "unit": "people"}
+  ],
+  "qualitative_highlights": [
+    "Industrial distribution segment grew 8% YoY on price + mix.",
+    "GP margin expanded 90 bps from procurement program savings.",
+    "Net debt reduced $4M from operating cash flow."
+  ],
+  "qualitative_risks": [
+    "Customer concentration: top 3 = 38% of revenue.",
+    "Q3 covenant cushion tightens to ~12% on max-leverage test.",
+    "Two senior FP&A hires still open."
+  ]
+}
